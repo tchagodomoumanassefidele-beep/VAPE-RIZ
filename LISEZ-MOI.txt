@@ -1,0 +1,7 @@
+VAPE-RIZ — Site vitrine
+Ouvrir index.html dans un navigateur ou publier les fichiers à la racine d'un dépôt GitHub Pages.
+Configuration : js/main.js, bloc CONFIG (téléphone, WhatsApp avec indicatif sans +, email, adresse, horaires).
+Les demandes ouvrent WhatsApp ou la messagerie : aucun serveur d'envoi.
+Photos manquantes : les emplacements affichent un fond de remplacement. Ajouter dans images/ les fichiers equipe.jpg, atelier.jpg, riz-etuve.jpg, brisures.jpg, paddy.jpg, nettoyage.jpg, decorticage.jpg, tri.jpg, conditionnement.jpg, puis rétablir les styles si nécessaire.
+Vérifier les textes, produits et coordonnées avant publication.
+GitHub : créer un dépôt, importer le contenu du dossier, Settings > Pages > Deploy from a branch > main / root > Save.

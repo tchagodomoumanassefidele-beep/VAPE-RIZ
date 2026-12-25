@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | VAPE-RIZ</title>
+<meta name="description" content="VAPE-RIZ, entreprise togolaise de transformation et de commercialisation du riz local. Produits, devis et partenariats."><meta property="og:title" content="Contact | VAPE-RIZ"><meta property="og:description" content="VAPE-RIZ, entreprise togolaise de transformation et de commercialisation du riz local. Produits, devis et partenariats.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<!-- En-tête -->
+<header><div class="wrap bar"><a class="logo" href="index.html">VAPE-RIZ</a><button id="burger" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button><nav id="nav"><a href="index.html">Accueil</a><a href="a-propos.html">À propos</a><a href="produits.html">Produits</a><a href="production.html">Production</a><a href="partenaires.html">Partenaires</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
+<main><section class="top"><div class="wrap"><h1>Contactez-nous</h1><p>Une question, un devis, une commande.</p></div></section><section><div class="wrap split"><form id="form" class="form"><label>Nom<input name="nom" required autocomplete="name"></label><label>Téléphone<input name="tel" type="tel" required></label><label>Produit<input name="produit" id="produit"></label><label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn gold" name="via" value="wa">Envoyer par WhatsApp</button> <button class="btn" name="via" value="mail">Envoyer par e-mail</button><p id="status" role="status"></p></form>
+<div><h2>Coordonnées</h2><p>Adresse : <span data-info="adresse">à renseigner</span><br>Téléphone : <span data-info="telephone">à renseigner</span><br>E-mail : <span data-info="email">à renseigner</span><br>Horaires : <span data-info="horaires">à renseigner</span></p><a class="btn" data-wa href="#"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a><iframe id="map" title="Carte de localisation" loading="lazy" src="https://maps.google.com/maps?q=Togo&z=7&output=embed"></iframe></div></div></section></main>
+<!-- Pied de page -->
+<footer><div class="wrap grid g3"><div><p class="logo">VAPE-RIZ</p><p>Riz local transformé au Togo.</p></div><nav><a href="index.html">Accueil</a><a href="a-propos.html">À propos</a><a href="produits.html">Produits</a><a href="production.html">Production</a><a href="partenaires.html">Partenaires</a><a href="contact.html" aria-current="page">Contact</a></nav><div><p data-info="adresse">Adresse à renseigner</p><p data-info="telephone">Téléphone à renseigner</p><a data-wa href="#">WhatsApp</a></div></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
